@@ -1,0 +1,3 @@
+1. Me gusta bastante toodo pq se ve bien esteticamente y eso, solo que no entendi como pasar el nivel del fantasma ese, tal vez podrias poner que cuando este en el pantano su velocidad sea mucho menor y que no se Sara se este quedando atrapada o algo por el estilo.
+2. Tal vez tb se podria tener un arma para defenderte de algunas entidades, como de la 666 que no entendi nad ade como matarla o asi
+3. Creo que esta muy bienn
